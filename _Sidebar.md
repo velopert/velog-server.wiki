@@ -1,2 +1,3 @@
 - [Home](https://github.com/velopert/velog-server/wiki)
-  
+- [Running on your machine](https://github.com/velopert/velog-server/wiki/Running-on-your-machine)
+- [How to login on development mode](https://github.com/velopert/velog-server/wiki/How-to-login-on-development-mode)
