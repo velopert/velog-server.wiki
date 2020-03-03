@@ -1,3 +1,2 @@
-Home
-How to login on development mode
-Running on your machine
+- [Home](https://github.com/velopert/velog-server/wiki)
+  
